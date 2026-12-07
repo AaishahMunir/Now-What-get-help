@@ -1,14 +1,16 @@
-# Now What? – Get Help
-
-### A step-by-step guide for when you get hacked or scammed.
+# Now What? — Online Safety & Incident Response Guide
 
 ## About the Project
 
-Now What? is a website I created to help people figure out what to do when something goes wrong online.
+Getting hacked, falling for a scam, receiving online threats, or clicking a suspicious link can be overwhelming. Knowing what to do next isn't always obvious.
 
-Getting hacked, falling for a scam or receiving online threats can be confusing, especially when you don't know where to start. This website aims to make things a little easier by providing simple instructions and guidance for different situations.
+Now What? is a website designed to make that first step easier. It provides simple, structured guidance to help users understand their situation, take appropriate next steps, preserve digital evidence, and find relevant reporting information in Pakistan.
 
-## What You Can Do on the Website
+🌐 Live Website
+
+[Visit Now What?](https://aaishahmunir.github.io/Now-What-get-help/)
+
+## Features
 
 - Choose from four common online security situations.
 - Answer a few questions to get guidance related to your situation.
